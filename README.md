@@ -35,14 +35,19 @@ You can click the Preview link to take a look at your changes.
 
 
 ## Reddit Games
+
 - ⚔️ [Shadow & Steel](https://www.reddit.com/r/shadowsndsteel_dev/) - Reddit dungeon card game
 - 🎲 [Sudoku Game](https://www.reddit.com/r/SudokuPuzzle/) - Reddit sudoku game
 
+
 ## Games
+
 - [Sudoku App](https://sudoku.ioblitz.com) - Sudoku game developed in react with back end to support game save, compete with friends
 - [20 questions game using AI](https://blackarck.itch.io/twenty-questions-with-ai-chatgpt) - Play Twenty question games with Chat GPT, User Interface is designed in GoDot
 - [Terminal Blaster - Dotnet Console Game](https://github.com/blackarck/TerminalBlaster) - Play a shooter game in your console
 - [Inkarcade - Dotnet Console Game Engine ](https://github.com/blackarck/inkarcade) - Make console dotnet game
+- [Sky Explorer](https://games.askproso.ai/) - Open Source geography learning game, 100% AI developed
+
 
 ## Discord Bot Projects
 - [NumberLogicGame Bot](https://discord.com/oauth2/authorize?client_id=1168555643939078215) - A bot using which you can play a number logic guessing game based on feedback on previous guess Stores Game state using API. Hosted on AWS, linked with SQLite DB
